@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://fetchanything.dev/favicon.ico" alt="FetchAnything Logo" /> [FetchAnything](https://github.com/fetchanything/fetchanything-mcp) - Give AI agents dynamic 2-tool capability discovery and pay-per-call execution across 70+ external data platforms (Google SERP/SEO, Reddit, TikTok, YouTube, Amazon, verified B2B emails, equities, and DeFi) with one prepaid key.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
